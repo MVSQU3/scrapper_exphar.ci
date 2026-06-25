@@ -82,14 +82,16 @@ function buildEmail(pharmacy) {
             </p>
 
             <p style="font-size:15px;color:#475569;line-height:1.7;margin:0 0 16px;">
-              En tant que responsable de <strong>${pharmacy.etablissement}</strong> à <strong>${pharmacy.ville}</strong>,
-              vous savez combien la gestion des produits périssables peut être chronophage :
-              dates d'expiration à surveiller, pertes à minimiser, retours fournisseurs à anticiper…
+              En tant que responsable de la <strong>${pharmacy.etablissement}</strong> à <strong>${pharmacy.ville}</strong>,
+              vous savez que les produits périmés représentent une perte financière directe pour votre officine.
+              Entre les dates d'expiration à surveiller manuellement et le stress des inventaires,
+              le suivi du cycle de vie des médicaments est un vrai casse-tête.
             </p>
 
             <p style="font-size:15px;color:#475569;line-height:1.7;margin:0 0 24px;">
-              <strong>Amani Stock</strong> est une application mobile conçue spécialement pour les pharmacies
-              ouest-africaines. Elle vous aide à :
+              C'est pourquoi nous avons créé <strong>Amani Stock</strong>, une solution conçue spécialement
+              pour les pharmacies. Elle vous aide à suivre vos médicaments par lot, anticiper les péremptions,
+              sécuriser vos ventes et réduire les pertes, directement depuis votre smartphone ou votre ordinateur.
             </p>
 
             <table width="100%" cellpadding="0" cellspacing="0" style="margin:0 0 24px;">
@@ -126,6 +128,17 @@ function buildEmail(pharmacy) {
               </tr>
             </table>
 
+            <p style="font-size:15px;color:#475569;line-height:1.7;margin:0 0 16px;">
+              Aujourd'hui, plusieurs pharmacies continuent de gérer leurs dates de péremption sur papier
+              ou à travers des fichiers Excel difficiles à maintenir. Amani Stock automatise ce suivi afin
+              que vous puissiez consacrer davantage de temps à vos patients et à la gestion de votre officine.
+            </p>
+
+            <p style="font-size:15px;color:#475569;line-height:1.7;margin:0 0 24px;">
+              Nous recherchons actuellement quelques pharmacies partenaires en Afrique de l'Ouest pour tester
+              la solution dans des conditions réelles et recueillir leurs retours avant le lancement officiel.
+            </p>
+
             <!-- CTA -->
             <table width="100%" cellpadding="0" cellspacing="0">
               <tr>
@@ -134,14 +147,14 @@ function buildEmail(pharmacy) {
                      style="display:inline-block;background:#f59e0b;color:#1a1a2e;text-decoration:none;
                             padding:14px 36px;border-radius:8px;font-weight:bold;font-size:16px;
                             box-shadow:0 2px 8px rgba(245,158,11,0.3);">
-                    Tester gratuitement →
+                    👉 Devenir pharmacie pilote
                   </a>
                 </td>
               </tr>
             </table>
 
             <p style="font-size:14px;color:#94a3b8;line-height:1.6;margin:0;text-align:center;">
-              Aucune carte bancaire requise · Données sécurisées · Support WhatsApp
+              Aucune carte bancaire requise · Accompagnement à l'installation · Support WhatsApp dédié
             </p>
           </td>
         </tr>
