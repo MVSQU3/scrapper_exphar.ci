@@ -1,0 +1,22 @@
+{
+  "name": "scraper-exphar",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape-exphar.js",
+    "preview": "node send-invitations.js --dry-run",
+    "send": "node send-invitations.js",
+    "send:test": "node send-invitations.js --limit 3"
+  },
+  "dependencies": {
+    "googleapis": "^144.0.0",
+    "nodemailer": "^6.10.1",
+    "puppeteer": "^23.0.0",
+    "xlsx": "^0.18.5"
+  },
+  "description": "Scrape l'annuaire des pharmaciens d'Exphar CI et envoie les données dans un Google Sheet.",
+  "main": "scrapper.js",
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
